@@ -22,7 +22,7 @@ You can also provide a product ID directly in braces, for example `Peanut Butter
 An `.order` file can list multiple recipes, one path per line. Paths in the order file are relative to the `recipes` directory; blank lines are ignored. For example, `orders/10-17-26.order` can be passed directly to the executable:
 
 ```text
-cabal run hyvee-shop -- orders/10-17-26.order
+cabal run hyvee-shop -- orders/2026/12/05.order
 ```
 
 ## Build and run
